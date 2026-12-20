@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../common.css">
+<style>
+  .calc { margin-top:40px; background:#f7f9fc; border:4px solid #1c2638; border-radius:28px; padding:34px 30px; text-align:center; }
+  .calc .f { font-size:40px; font-weight:700; line-height:1.6; }
+  .calc .eq { font-size:40px; font-weight:700; color:#5b6f8a; margin-top:8px; }
+  .calc .ans { font-size:92px; font-weight:900; margin-top:6px; line-height:1.2; }
+  .calc .ans small { font-size:48px; }
+  .opt { display:flex; gap:24px; align-items:flex-start; margin-top:40px; }
+  .opt .n2 { width:64px; height:64px; border-radius:50%; background:#1c2638; color:#fff; font-size:36px; font-weight:900; text-align:center; line-height:64px; flex-shrink:0; }
+  .opt .t { font-size:44px; font-weight:900; line-height:1.4; }
+  .opt .d { font-size:34px; color:#33435c; margin-top:6px; line-height:1.55; font-weight:500; }
+  .row2 { display:flex; justify-content:space-between; font-size:32px; font-weight:500; padding:10px 0; border-bottom:2px dashed #c5d0de; }
+  .row2 b { font-weight:900; }
+</style>
+</head><body>
+
+<!-- 1 cover -->
+<div class="slide cover" id="s1">
+  <div class="page">1/6</div>
+  <div class="cover-top" style="top:190px;">
+    <div class="bigq">毎朝のヒゲ剃り、地味にだるくない？</div>
+    <h1 style="margin-top:44px;"><span class="small">ヒゲ剃りに</span><br><span class="small">大学4年間で使う</span><br><span class="mark">時間とお金</span></h1>
+    <div class="sub" style="margin-top:44px;">ざっくり計算してみた</div>
+  </div>
+  <img class="char" src="../assets/mochio_beard.png" style="width:330px; left:375px; top:980px;">
+  <div class="swipe">スワイプ →</div>
+  <div class="handle2"><img src="../assets/avatar.png">@mochio_mens_biyou</div>
+</div>
+
+<!-- 2 time -->
+<div class="slide" id="s2">
+  <div class="page">2/6</div>
+  <div class="card txt plain">
+    <span class="label">時間</span>
+    <h2>1日<span class="mark">10分</span>だとすると</h2>
+    <div class="calc">
+      <div class="f">10分 × 365日 × 4年</div>
+      <div class="eq">＝</div>
+      <div class="ans">約243<small>時間</small></div>
+    </div>
+    <p>まる10日分くらい。<br>ずっとヒゲ剃ってる計算になる。</p>
+  </div>
+  <img class="char" src="../assets/mochio_clean.png" style="width:200px; right:44px; bottom:84px;">
+  <div class="handle2"><img src="../assets/avatar.png">@mochio_mens_biyou</div>
+</div>
+
+<!-- 3 money -->
+<div class="slide" id="s3">
+  <div class="page">3/6</div>
+  <div class="card txt plain">
+    <span class="label">お金</span>
+    <h2>本体・替刃・フォーム<br><span class="mark">全部込み</span>だと</h2>
+    <div class="calc" style="text-align:left; padding:28px 30px;">
+      <div class="row2"><span>カミソリ本体（替刃2個付）</span><b>1,560円</b></div>
+      <div class="row2"><span>替刃 4個入り × 12パック</span><b>36,684円</b></div>
+      <div class="row2"><span>フォーム × 24本</span><b>12,000円</b></div>
+      <div class="ans" style="text-align:center; margin-top:14px;">約50,000<small>円</small></div>
+    </div>
+    <p class="hand" style="margin-top:22px; font-size:28px;">※替刃はメーカーおすすめの月1回交換、<br>フォームは2か月に1本で計算。<br>価格はドラッグストア通販を参考にした<br>ざっくりの計算。</p>
+  </div>
+  <img class="char" src="../assets/mochio_clean.png" style="width:170px; right:44px; bottom:84px;">
+  <div class="handle2"><img src="../assets/avatar.png">@mochio_mens_biyou</div>
+</div>
+
+<!-- 4 feeling -->
+<div class="slide" id="s4">
+  <div class="page">4/6</div>
+  <div class="card txt plain">
+    <h2>毎日のことだから、<br><span class="mark">気づかないうちに</span><br>けっこう使ってる</h2>
+    <p>しかも、剃っても<br>次の日にはまた生えてくる。</p>
+    <p>僕はヒゲがすぐ生えてくるタイプだから、<br>毎日剃るしかない。<br>計算してみて、正直ちょっとびっくりした。</p>
+  </div>
+  <img class="char" src="../assets/mochio_clean.png" style="width:200px; right:44px; bottom:84px;">
+  <div class="handle2"><img src="../assets/avatar.png">@mochio_mens_biyou</div>
+</div>
+
+<!-- 5 options -->
+<div class="slide" id="s5">
+  <div class="page">5/6</div>
+  <div class="card txt plain">
+    <h2>減らす方法は<br><span class="mark">大きく2つ</span></h2>
+    <div class="opt"><div class="n2">1</div><div><div class="t">剃る時間を短くする</div><div class="d">電気シェーバーにする、<br>剃る前の準備をちゃんとする</div></div></div>
+    <div class="opt"><div class="n2">2</div><div><div class="t">ヒゲ自体を減らす</div><div class="d">ヒゲ脱毛で、<br>剃る回数そのものを減らす</div></div></div>
+  </div>
+  <img class="char" src="../assets/mochio_clean.png" style="width:200px; right:44px; bottom:84px;">
+  <div class="handle2"><img src="../assets/avatar.png">@mochio_mens_biyou</div>
+</div>
+
+<!-- 6 next -->
+<div class="slide" id="s6">
+  <div class="page">6/6</div>
+  <div class="card txt plain">
+    <span class="label">次は</span>
+    <h2>じゃあ、<br><span class="mark">ヒゲ脱毛</span>って<br>実際どうなの？</h2>
+    <p>料金は？ 何回通うの？ 痛いの？<br>大学生でも通えるの？</p>
+    <p>気になることが多すぎるから、<br>次はちゃんと調べてまとめる予定。</p>
+  </div>
+  <img class="char" src="../assets/mochio_clean.png" style="width:200px; right:44px; bottom:84px;">
+  <div class="handle2"><img src="../assets/avatar.png">@mochio_mens_biyou</div>
+</div>
+
+</body></html>
